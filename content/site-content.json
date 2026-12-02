@@ -2,8 +2,8 @@
   "_comment": "Every visible string on the site lives here. Edit at /admin or by hand. Keys starting with _ are notes for editors and never render. See content/SCHEMA.md for a field guide.",
   "meta": {
     "_comment": "Browser tab title and search/social description.",
-    "siteTitle": "Prasanna Kumar — AI Product Engineer",
-    "description": "Prasanna Kumar Peram — AI Product Engineer with 4 years building backend services, REST/webhook integrations, and Generative-AI features in Python and Java on Linux."
+    "siteTitle": "Prasanna Kumar — Forward Deployed Engineer",
+    "description": "Prasanna Kumar Peram — Forward Deployed Engineer with 4 years building production Python and Java services, REST APIs, enterprise integrations and GenAI/RAG features, deployed with Docker and CI/CD on AWS."
   },
   "nav": {
     "_comment": "Top navigation. links[].href are #section anchors.",
@@ -44,11 +44,11 @@
   },
   "hero": {
     "_comment": "Full-screen 3D neural-network hero. resumeFile is a path under /public.",
-    "availability": "Open to AI Product Engineer & Backend roles",
+    "availability": "Open to Forward Deployed & Backend Engineering roles",
     "greeting": "Hi, I'm",
     "name": "Prasanna Kumar",
-    "title": "AI Product Engineer · Backend, Systems & APIs",
-    "subtitle": "I turn customer requirements into reliable systems — Python & Java backends, REST/webhook and protocol-level integrations, and Generative-AI features, traced and tuned on Linux.",
+    "title": "Forward Deployed Engineer · Backend, Systems & API Development",
+    "subtitle": "I turn customer business challenges into scalable technical solutions — owning delivery end to end, from requirement analysis and rapid prototyping through production Python and Java services, REST APIs, enterprise integrations and GenAI features.",
     "ctaPrimaryLabel": "View my work",
     "ctaPrimaryHref": "#projects",
     "ctaSecondaryLabel": "Get in touch",
@@ -59,11 +59,12 @@
   },
   "about": {
     "_comment": "photo is a path under /public; empty string shows a stylized placeholder.",
-    "heading": "I build reliable systems — from requirement to production support.",
+    "heading": "Forward Deployed Engineer — from customer problem to production.",
     "eyebrow": "About",
     "paragraphs": [
-      "Software engineer with 4 years designing, prototyping, and deploying solutions in Python and Java — working directly with internal and external customers to turn their requirements into working, reliable systems.",
-      "I fit products into customer environments through HTTP/REST APIs, webhooks, and protocol-level integrations, and trace complex issues across services on Linux/Ubuntu to fix them at the source. Strong foundation in object-oriented design, algorithms, multi-threading and concurrency, and networking — with reusable shared libraries, clear documentation, and test procedures behind every delivery."
+      "Forward Deployed Engineer with 4 years designing, prototyping and deploying production applications in Python and Java, working directly with internal and external customers to turn business challenges into scalable technical solutions.",
+      "I build and consume REST APIs, webhooks and enterprise integrations backed by SQL and relational data processing, and ship through Git-based CI/CD pipelines with Docker on AWS. Hands-on with GenAI applications — LLM integration, prompt engineering and RAG — and quick to build proofs of concept that test business and technical requirements.",
+      "Strong foundation in data structures, algorithms, object-oriented design and concurrency, with a track record of systematic debugging and root cause analysis across services running on Linux in production — owning delivery through testing, deployment, documentation and production support."
     ],
     "photo": "/prasanna.png",
     "photoAlt": "Portrait of Prasanna Kumar Peram",
@@ -76,18 +77,18 @@
         "label": "Years of experience"
       },
       {
-        "id": "stat-companies",
-        "value": 3,
+        "id": "stat-orgs",
+        "value": 4,
         "decimals": 0,
         "suffix": "",
-        "label": "Companies shipped for"
+        "label": "Organizations delivered for"
       },
       {
         "id": "stat-ops",
         "value": 40,
         "decimals": 0,
         "suffix": "%",
-        "label": "Manual ops cut for customers"
+        "label": "Manual intervention cut"
       },
       {
         "id": "stat-qa",
@@ -97,14 +98,18 @@
         "label": "QA effort automated away"
       }
     ],
-    "chipsLabel": "What I bring",
+    "chipsLabel": "How I work",
     "chips": [
-      "End-to-End Ownership",
-      "Generative AI / LLMs",
-      "REST & Webhooks",
+      "End-to-End Delivery",
+      "Proof of Concept & Rapid Prototyping",
+      "Requirement Analysis",
+      "Customer Communication",
+      "Microservices",
+      "Event-Driven Architecture",
+      "Distributed Systems",
       "Concurrency",
-      "Linux / Ubuntu",
-      "Root-Cause Debugging"
+      "Agile / Scrum",
+      "Production Support"
     ]
   },
   "experience": {
@@ -116,43 +121,72 @@
     "items": [
       {
         "id": "exp-denalix",
-        "role": "AI Product Engineer / Forward Deployed Engineer",
+        "role": "Forward Deployed Engineer",
         "company": "Denalix Tech LLC",
         "period": "Jun 2025 — Present",
         "location": "Cleveland, OH, USA",
         "current": true,
         "points": [
-          "Own software solutions end to end with internal and external customers — from requirement analysis and prototyping through architecture, release, and handoff — backed by PyTest suites, API contracts, and operational runbooks so features stay supportable after delivery.",
-          "Integrate Generative AI / LLM capabilities into a live product, defining interfaces, error handling, and guardrails between model calls and application logic.",
-          "Build production backend services and RESTful APIs that integrate with external systems through webhooks and multi-protocol interfaces, using object-oriented design and asynchronous/concurrent execution to meet throughput and latency requirements.",
-          "Troubleshoot difficult production issues, design and ship fixes, and communicate root cause, schedule impact, and workarounds directly to customers.",
-          "Build Grafana dashboards and feature-level metrics to monitor production services and measure the post-launch impact of each release.",
-          "Design reusable Python libraries shared across products — standardizing error handling and configuration — and ship through Git/GitHub and Jenkins CI/CD to Linux-based environments."
+          "Translate internal and external customers' business challenges into scalable technical solutions, owning delivery end to end from requirement analysis and PoC prototyping through architecture, release and handoff — backed by PyTest suites, API contracts and operational runbooks.",
+          "Integrate Generative AI / LLM capabilities into a live product, applying prompt engineering and RAG to ground responses in production data, and defining interfaces, error handling and guardrails between model calls and application logic.",
+          "Design, develop, test and deploy backend services, RESTful APIs and enterprise integrations such as webhooks and multi-protocol interfaces backed by SQL, using object-oriented design and asynchronous/concurrent execution to meet throughput and latency targets.",
+          "Troubleshoot complex application, integration and production issues through systematic debugging and root cause analysis, then ship fixes and communicate root cause, schedule impact and workarounds directly to customers.",
+          "Build Grafana dashboards and feature-level metrics to monitor production services and measure each release's post-launch impact.",
+          "Design reusable Python libraries shared across products to standardize error handling and configuration, and deploy services through Git and Jenkins CI/CD pipelines to Linux-based environments."
         ],
         "stack": [
           "Python",
-          "Generative AI / LLMs",
-          "REST",
+          "REST APIs",
+          "GenAI / RAG",
           "Webhooks",
+          "SQL",
+          "Docker",
+          "AWS",
+          "Jenkins CI/CD",
           "Grafana",
-          "Jenkins",
           "Linux"
+        ]
+      },
+      {
+        "id": "exp-rcci",
+        "role": "RCCI Intern",
+        "company": "Case Western Reserve University",
+        "period": "Jun 2025 — Jun 2026",
+        "location": "Cleveland, OH, USA",
+        "current": false,
+        "points": [
+          "Managed and supported Linux-based HPC operations, ensuring high availability for large-scale data mining and research clusters, monitoring system health and optimizing DevOps workflows for complex computational environments.",
+          "Collaborated with researchers on exploratory data analysis and developed optimization strategies for VM allocation and resource scheduling — directly supporting AI/ML workloads by improving job throughput and cluster efficiency.",
+          "Used performance profiling tools to identify bottlenecks in large-scale data processing tasks, ensuring scalability and stability across the infrastructure.",
+          "Leveraged Git for version control and configuration management, maintaining rigorous Markdown documentation to standardize cluster workflows and improve cross-functional team efficiency.",
+          "Managed complex technical tasks and defect tracking in Jira under RCCI supervision, delivering production-ready system enhancements in an Agile environment."
+        ],
+        "stack": [
+          "Linux",
+          "HPC",
+          "Python",
+          "Performance Profiling",
+          "Resource Scheduling",
+          "Git",
+          "Jira"
         ]
       },
       {
         "id": "exp-phenom",
         "role": "Product Development Engineer",
-        "company": "Phenom People",
+        "company": "Phenom People Pvt Ltd",
         "period": "Jan 2022 — Aug 2023",
         "location": "Hyderabad, India",
         "current": false,
         "points": [
-          "Troubleshot difficult cross-service defects across multi-channel bot integrations, tracing failures through HTTP/REST and webhook flows to isolate root cause and implement fixes.",
-          "Integrated multi-channel interfaces (MS Teams, WhatsApp, SMS, Web) over HTTP/REST and webhooks using an event-driven, concurrency-aware architecture for reliable data flow across interconnected systems.",
-          "Designed an API automation framework with Karate and enforced code-quality gates (PyTest, Pylint, SonarLint) in Git/GitHub and Jenkins CI/CD, reducing manual QA effort by 50% and accelerating deployments.",
-          "Developed and optimized RESTful APIs (GET, PATCH, DELETE) for dynamic runtime configuration of system behavior, reducing manual intervention by implementation teams by 40%.",
-          "Designed common modules and libraries reused across multiple client bot products, standardizing configuration handling and reducing per-client engineering effort.",
-          "Built automation software in Python (Sanic) for HR operations — automated interview scheduling and candidate pre-screening — plus OOP-based internal-gig logic enforcing business-integrity constraints."
+          "Built enterprise integrations connecting multi-channel bot interfaces — MS Teams, WhatsApp, SMS and Web — over HTTP/REST and webhooks, using event-driven, concurrency-aware architecture to keep data flowing reliably across interconnected systems.",
+          "Designed and developed RESTful APIs for dynamic runtime configuration of system behaviour, reducing manual intervention by implementation teams by 40%.",
+          "Built a Karate API automation framework and enforced code quality gates — PyTest, Pylint, SonarLint — in Git/GitHub and Jenkins CI/CD pipelines, reducing manual QA effort by 50% and accelerating deployments.",
+          "Troubleshot complex cross-service defects in bot integrations through systematic debugging, tracing failures across HTTP/REST and webhook flows to isolate root cause and ship fixes.",
+          "Designed, prototyped and developed Python Sanic automation for HR operations, including automated interview scheduling, candidate pre-screening algorithms and object-oriented “internal gig” logic enforcing business rules.",
+          "Processed and managed large-scale bot messaging data across SQL and MongoDB, optimizing regex-based data-cleaning scripts to maintain data integrity.",
+          "Designed common modules and libraries reused across multiple client bot products, standardizing configuration handling and reducing per-client engineering effort by 15%.",
+          "Partnered with product managers and client teams on requirement analysis and schedule alignment in Agile/Scrum, translating client business needs into technical solutions."
         ],
         "stack": [
           "Python",
@@ -161,29 +195,31 @@
           "Webhooks",
           "MongoDB",
           "SQL",
-          "Jenkins",
-          "Karate"
+          "Karate",
+          "Jenkins CI/CD"
         ]
       },
       {
         "id": "exp-achala",
         "role": "Associate Software Engineer",
-        "company": "Achala IT Solutions",
+        "company": "Achala IT Solutions Pvt Ltd",
         "period": "Apr 2021 — Dec 2021",
         "location": "Hyderabad, India",
         "current": false,
         "points": [
-          "Contributed to the end-to-end SDLC of high-availability banking production systems on Linux, adhering to strict security, reliability, and performance standards.",
-          "Developed robust RESTful APIs in Java for data exchange between complex interfacing systems and third-party banking modules — handling protocol-level errors, timeouts, and retries.",
-          "Designed multi-threaded automated background schedulers managing high-volume batch processes and system monitoring, mirroring Java frameworks such as Spring Boot.",
-          "Applied algorithms and relational data modeling to optimize complex queries, improving responsiveness under heavy concurrent load while preserving data integrity.",
-          "Profiled and tuned critical banking features with Postman and debugging tools, building scalable, reusable OOP codebases in Java."
+          "Contributed to the end-to-end SDLC of high-availability banking production systems on Linux, adhering to strict security, reliability and performance standards.",
+          "Developed robust RESTful APIs in Java to facilitate data exchange between complex interfacing systems and third-party banking modules, handling protocol-level errors, timeouts and retries.",
+          "Designed and implemented automated multi-threaded background schedulers managing high-volume batch processes and system monitoring tasks, mirroring the logic used in Java application frameworks such as Spring Boot.",
+          "Applied algorithms and relational data modeling to optimize complex queries, improving system responsiveness under heavy concurrent load while preserving data integrity.",
+          "Applied object-oriented programming principles in Java to build scalable, maintainable and reusable codebases, enabling faster feature expansion and cross-team collaboration.",
+          "Performed system profiling using Postman and debugging tools to troubleshoot bottlenecks and implement performance tuning for critical banking features."
         ],
         "stack": [
           "Java",
           "Spring Boot",
-          "Multi-threading",
+          "REST",
           "SQL",
+          "Multi-threading",
           "Postman",
           "Linux"
         ]
@@ -194,127 +230,130 @@
     "_comment": "image empty string → a unique themed SVG placeholder is drawn per motif (chatbot | api | automation | network | bank | ai). details[] carries the full story shown in the modal.",
     "heading": "Things I've built.",
     "eyebrow": "Projects",
-    "blurb": "Production systems from HR-tech chatbots to banking backends — each one shipped, measured, and iterated.",
+    "blurb": "Production systems delivered directly with customers — from GenAI features and enterprise integrations to banking backends — each one shipped, measured and supported.",
     "openLabel": "View details",
     "modalCloseLabel": "Close",
     "modalDetailsHeading": "What I did",
     "modalStackHeading": "Built with",
     "items": [
       {
-        "id": "proj-hr-bot",
-        "title": "HR AI Virtual Assistant",
-        "tagline": "Conversational AI that screens, schedules, and recommends jobs for thousands of candidates.",
+        "id": "proj-genai",
+        "title": "GenAI & RAG Product Features",
+        "tagline": "LLM capabilities embedded in a live product, grounded in production data.",
         "image": "",
         "imageAlt": "",
-        "motif": "chatbot",
+        "motif": "ai",
         "tags": [
-          "Rasa",
-          "Python",
-          "NLP",
-          "Chatbot"
+          "LLM Integration",
+          "Prompt Engineering",
+          "RAG",
+          "Python"
         ],
         "details": [
-          "Developed an HR AI virtual assistant on the Rasa stack that displays jobs, resolves user queries and FAQs, pre-screens candidates, and schedules interviews with recruiters.",
-          "Added personalized job recommendations based on user interests and behavior.",
-          "Shipped across candidate experience (web, Facebook, text-to-apply SMS) and employee experience (web, text-to-refer SMS, MS Teams) platforms.",
-          "Automated WhatsApp messaging flows through predefined Python functions and built regex support for client-specific email and mobile formats."
+          "Integrate Generative AI / LLM capabilities into a live product at Denalix Tech, applying prompt engineering and RAG to ground model responses in real production data.",
+          "Define the interfaces, error handling and guardrails between model calls and application logic so AI features fail safely and predictably.",
+          "Build proofs of concept quickly to test both business and technical requirements before committing to a full build.",
+          "Ship the resulting services as production Python behind REST APIs, deployed through Jenkins CI/CD."
         ]
       },
       {
-        "id": "proj-bot-config",
-        "title": "Bot Configuration Platform",
-        "tagline": "Self-serve REST APIs that cut manual bot configuration work by 40%.",
+        "id": "proj-integrations",
+        "title": "Enterprise Integration Layer",
+        "tagline": "Multi-channel, multi-protocol integrations that keep data flowing across systems.",
+        "image": "",
+        "imageAlt": "",
+        "motif": "network",
+        "tags": [
+          "Webhooks",
+          "HTTP/REST",
+          "Event-Driven",
+          "Concurrency"
+        ],
+        "details": [
+          "Built enterprise integrations connecting multi-channel bot interfaces — MS Teams, WhatsApp, SMS and Web — over HTTP/REST and webhooks.",
+          "Used event-driven, concurrency-aware architecture to keep data flowing reliably across interconnected systems.",
+          "Traced cross-service defects through HTTP/REST and webhook flows via systematic debugging to isolate root cause and ship fixes.",
+          "At Denalix, extended the same approach to customer-facing enterprise integrations backed by SQL, meeting throughput and latency targets."
+        ]
+      },
+      {
+        "id": "proj-config-api",
+        "title": "Dynamic Runtime Configuration APIs",
+        "tagline": "Self-serve REST APIs that cut manual intervention by implementation teams 40%.",
         "image": "",
         "imageAlt": "",
         "motif": "api",
         "tags": [
-          "REST",
+          "REST API Design",
           "Sanic",
           "MongoDB",
           "Microservices"
         ],
         "details": [
-          "Designed GET / PATCH / DELETE REST APIs to update bot messages for client-specific requirements — removing most manual work for implementation teams.",
-          "Built a customized job-alerts feature flag so clients can enable or disable features per tenant.",
+          "Designed and developed RESTful APIs for dynamic runtime configuration of system behaviour, reducing manual intervention by implementation teams by 40%.",
           "Developed microservices with the Python Sanic framework behind an API gateway.",
-          "Wrote maintenance scripts to bulk-update bot messages while preserving structure and hygiene."
+          "Processed and managed large-scale messaging data across SQL and MongoDB, optimizing regex-based data-cleaning scripts to maintain data integrity.",
+          "Designed common modules and shared libraries reused across multiple client products, standardizing configuration handling and reducing per-client engineering effort by 15%."
+        ]
+      },
+      {
+        "id": "proj-hr-bot",
+        "title": "HR Automation & Virtual Assistant",
+        "tagline": "Python Sanic automation for interview scheduling, pre-screening and internal gigs.",
+        "image": "",
+        "imageAlt": "",
+        "motif": "chatbot",
+        "tags": [
+          "Python",
+          "Sanic",
+          "Automation",
+          "OOP"
+        ],
+        "details": [
+          "Designed, prototyped and developed Python Sanic automation for HR operations, including automated interview scheduling and candidate pre-screening algorithms.",
+          "Implemented object-oriented “internal gig” logic enforcing business rules — such as preventing a gig manager from applying to gigs they created.",
+          "Delivered across candidate and employee experience platforms spanning web, SMS and MS Teams channels.",
+          "Partnered with product managers and client teams on requirement analysis and schedule alignment in Agile/Scrum."
         ]
       },
       {
         "id": "proj-karate",
-        "title": "Karate API Automation Suite",
-        "tagline": "BDD-style API test coverage for every bot-team service — QA effort down 50%.",
+        "title": "API Automation & Quality Gates",
+        "tagline": "Karate framework plus CI/CD quality gates — manual QA effort down 50%.",
         "image": "",
         "imageAlt": "",
         "motif": "automation",
         "tags": [
           "Karate",
-          "BDD",
-          "Jenkins",
-          "CI/CD"
+          "PyTest",
+          "Jenkins CI/CD",
+          "Pylint / SonarLint"
         ],
         "details": [
-          "Designed and implemented a Karate-based API automation framework covering all services owned by the bot team.",
-          "Wrote BDD scenarios in Gherkin syntax for readability, reusability, and traceability to business requirements.",
-          "Wired the suite into Jenkins CI/CD so every release is gated by the automation pass.",
-          "Reduced manual QA effort by roughly 50% and accelerated the deployment lifecycle."
-        ]
-      },
-      {
-        "id": "proj-gigs",
-        "title": "Internal Gigs Platform",
-        "tagline": "OOP business logic for company-internal short-term jobs with airtight integrity rules.",
-        "image": "",
-        "imageAlt": "",
-        "motif": "network",
-        "tags": [
-          "Python",
-          "OOP",
-          "Domain Logic"
-        ],
-        "details": [
-          "Led the object-oriented business logic for 'gigs' — small jobs internal to the company.",
-          "Enforced integrity constraints such as preventing a gig manager from applying to gigs they created.",
-          "Collaborated with the product team through grooming, tech talks, and sprint ceremonies to shape the feature."
+          "Built a Karate API automation framework covering the services owned by the team, with BDD-style scenarios traceable to business requirements.",
+          "Enforced code quality gates — PyTest, Pylint and SonarLint — across Git/GitHub and Jenkins CI/CD pipelines.",
+          "Reduced manual QA effort by roughly 50% and accelerated the deployment lifecycle.",
+          "Carried the same testing discipline forward at Denalix with PyTest suites and API contracts backing every release."
         ]
       },
       {
         "id": "proj-banking",
         "title": "Banking Backend Services",
-        "tagline": "High-availability backend features for production banking systems.",
+        "tagline": "High-availability Java services and multi-threaded schedulers for production banking.",
         "image": "",
         "imageAlt": "",
         "motif": "bank",
         "tags": [
           "Java",
           "Spring Boot",
-          "Schedulers",
+          "Multi-threading",
           "SQL"
         ],
         "details": [
-          "Developed backend features for a production banking project under strict security and performance standards.",
-          "Built APIs to retrieve user information for third-party banking modules.",
-          "Implemented automated multi-threaded background schedulers for high-volume batch processing and monitoring.",
-          "Profiled and tuned critical features with Postman and debugging tools."
-        ]
-      },
-      {
-        "id": "proj-genai",
-        "title": "GenAI Product Features",
-        "tagline": "LLM-powered workflows embedded directly into a live product.",
-        "image": "",
-        "imageAlt": "",
-        "motif": "ai",
-        "tags": [
-          "Generative AI",
-          "LLM",
-          "Python",
-          "Guardrails"
-        ],
-        "details": [
-          "Embed Generative AI / LLM capabilities into product features at Denalix Tech — automating workflows and unlocking functionality that wasn't feasible before.",
-          "Ship production Python services and REST APIs that wrap model calls with guardrails, error handling, and observability.",
-          "Iterate directly with users: measure impact, keep what works, rebuild what doesn't."
+          "Contributed to the end-to-end SDLC of high-availability banking production systems on Linux under strict security, reliability and performance standards.",
+          "Developed robust RESTful APIs in Java for data exchange with third-party banking modules, handling protocol-level errors, timeouts and retries.",
+          "Designed automated multi-threaded background schedulers managing high-volume batch processes and system monitoring tasks.",
+          "Applied algorithms and relational data modeling to optimize complex queries, improving responsiveness under heavy concurrent load; profiled and tuned critical features with Postman and debugging tools."
         ]
       }
     ]
@@ -326,22 +365,22 @@
     "groups": [
       {
         "id": "sg-langs",
-        "title": "Languages & Databases",
+        "title": "Languages & Data",
         "items": [
           {
             "id": "sk-python",
             "name": "Python",
-            "level": 92
+            "level": 93
           },
           {
             "id": "sk-java",
             "name": "Java",
-            "level": 82
+            "level": 80
           },
           {
             "id": "sk-sql",
-            "name": "SQL",
-            "level": 85
+            "name": "SQL & Relational Design",
+            "level": 86
           },
           {
             "id": "sk-mongo",
@@ -349,87 +388,154 @@
             "level": 80
           },
           {
-            "id": "sk-c",
-            "name": "C",
-            "level": 68
+            "id": "sk-bash",
+            "name": "Bash / C",
+            "level": 72
           }
         ]
       },
       {
-        "id": "sg-ai",
-        "title": "AI & Integration",
+        "id": "sg-genai",
+        "title": "Generative AI",
         "items": [
           {
-            "id": "sk-genai",
-            "name": "Generative AI / LLMs",
-            "level": 88
-          },
-          {
-            "id": "sk-claude",
-            "name": "Claude Code / AI Tooling",
+            "id": "sk-llm",
+            "name": "LLM Integration",
             "level": 90
           },
           {
-            "id": "sk-rest",
-            "name": "REST & Webhook Integration",
-            "level": 92
+            "id": "sk-prompt",
+            "name": "Prompt Engineering",
+            "level": 90
           },
           {
-            "id": "sk-rasa",
-            "name": "Rasa / Chatbots",
-            "level": 80
+            "id": "sk-rag",
+            "name": "Retrieval-Augmented Generation",
+            "level": 85
+          },
+          {
+            "id": "sk-aitools",
+            "name": "Claude Code / Codex / Copilot",
+            "level": 92
           }
         ]
       },
       {
-        "id": "sg-systems",
-        "title": "Systems & Backend",
+        "id": "sg-api",
+        "title": "APIs & Enterprise Integration",
         "items": [
           {
+            "id": "sk-rest",
+            "name": "RESTful API Design & Consumption",
+            "level": 93
+          },
+          {
+            "id": "sk-webhooks",
+            "name": "Webhooks & Multi-Protocol",
+            "level": 88
+          },
+          {
+            "id": "sk-frameworks",
+            "name": "Sanic / Spring Boot",
+            "level": 84
+          },
+          {
+            "id": "sk-postman",
+            "name": "Postman",
+            "level": 88
+          }
+        ]
+      },
+      {
+        "id": "sg-cloud",
+        "title": "Cloud, Containers & CI/CD",
+        "items": [
+          {
+            "id": "sk-aws",
+            "name": "AWS",
+            "level": 78
+          },
+          {
+            "id": "sk-docker",
+            "name": "Docker",
+            "level": 82
+          },
+          {
+            "id": "sk-k8s",
+            "name": "Kubernetes",
+            "level": 70
+          },
+          {
+            "id": "sk-jenkins",
+            "name": "Jenkins CI/CD",
+            "level": 86
+          },
+          {
+            "id": "sk-git",
+            "name": "Git / GitHub",
+            "level": 92
+          },
+          {
             "id": "sk-linux",
-            "name": "Linux / Ubuntu",
-            "level": 85
+            "name": "Linux (Ubuntu)",
+            "level": 88
+          }
+        ]
+      },
+      {
+        "id": "sg-ops",
+        "title": "Troubleshooting & Production Support",
+        "items": [
+          {
+            "id": "sk-debug",
+            "name": "Debugging & Root Cause Analysis",
+            "level": 92
           },
           {
-            "id": "sk-micro",
-            "name": "Microservices / Sanic",
-            "level": 85
+            "id": "sk-prod",
+            "name": "Production Troubleshooting",
+            "level": 88
           },
           {
-            "id": "sk-concurrency",
-            "name": "Concurrency & Multi-threading",
+            "id": "sk-perf",
+            "name": "Performance Tuning & Profiling",
+            "level": 82
+          },
+          {
+            "id": "sk-grafana",
+            "name": "Grafana Dashboards & Metrics",
             "level": 80
-          },
-          {
-            "id": "sk-spring",
-            "name": "Spring Boot",
-            "level": 65
           }
         ]
       },
       {
         "id": "sg-quality",
-        "title": "Quality & Delivery",
+        "title": "Testing, Architecture & Fundamentals",
         "items": [
           {
+            "id": "sk-pytest",
+            "name": "PyTest / Unit Testing",
+            "level": 88
+          },
+          {
             "id": "sk-karate",
-            "name": "Karate / PyTest",
+            "name": "Karate API Automation",
+            "level": 88
+          },
+          {
+            "id": "sk-arch",
+            "name": "Microservices & Event-Driven Design",
             "level": 86
           },
           {
-            "id": "sk-jenkins",
-            "name": "Jenkins CI/CD",
+            "id": "sk-dsa",
+            "name": "Data Structures & Algorithms",
+            "level": 88
+          },
+          {
+            "id": "sk-concur",
+            "name": "Multi-threading & Concurrency",
             "level": 82
-          },
-          {
-            "id": "sk-git",
-            "name": "Git / GitHub",
-            "level": 90
-          },
-          {
-            "id": "sk-grafana",
-            "name": "Grafana / Observability",
-            "level": 75
           }
         ]
       }
@@ -459,11 +565,11 @@
     ],
     "focusHeading": "Graduate focus areas",
     "focusAreas": [
-      "Data Engineering",
-      "Machine Learning",
+      "Data Structures & Algorithms",
       "Distributed Systems",
-      "Data Privacy & LLMs",
-      "Algorithms"
+      "Object-Oriented Design",
+      "Multi-threading & Concurrency",
+      "Data Processing"
     ],
     "blogHeading": "Writing",
     "blogText": "I write about AI and data privacy in the LLM era.",
@@ -473,6 +579,21 @@
       {
         "id": "cert-dsa",
         "name": "Data Structures and Algorithms",
+        "issuer": "Udacity"
+      },
+      {
+        "id": "cert-de",
+        "name": "Data Engineering Nanodegree",
+        "issuer": "Udacity"
+      },
+      {
+        "id": "cert-ds",
+        "name": "Data Streaming Nanodegree",
+        "issuer": "Udacity"
+      },
+      {
+        "id": "cert-aipm",
+        "name": "AI Product Manager Nanodegree",
         "issuer": "Udacity"
       },
       {
@@ -489,21 +610,6 @@
         "id": "cert-oop",
         "name": "Object Oriented Programming (Java)",
         "issuer": "IIT Bombay"
-      },
-      {
-        "id": "cert-de",
-        "name": "Data Engineering Nanodegree",
-        "issuer": "Udacity"
-      },
-      {
-        "id": "cert-dstream",
-        "name": "Data Streaming Nanodegree",
-        "issuer": "Udacity"
-      },
-      {
-        "id": "cert-pds",
-        "name": "Programming for Data Science with Python",
-        "issuer": "Udacity"
       }
     ]
   },
@@ -511,7 +617,7 @@
     "_comment": "Info cards with one-click copy. href empty = plain card, no link.",
     "heading": "Let's build something that scales.",
     "eyebrow": "Contact",
-    "blurb": "I'm open to AI Product Engineer, backend, and forward-deployed roles — owning solutions from requirement to production support. The fastest way to reach me is email — I read everything.",
+    "blurb": "I'm open to Forward Deployed and Backend Engineering roles — working directly with customers, owning delivery end to end. The fastest way to reach me is email — I read everything.",
     "copyLabel": "Copy",
     "copiedLabel": "Copied",
     "copyAnnouncement": "copied to clipboard",
@@ -543,7 +649,7 @@
   "footer": {
     "_comment": "The year is added automatically before `text`.",
     "text": "Prasanna Kumar Peram",
-    "tagline": "AI Product Engineer · Cleveland, Ohio",
+    "tagline": "Forward Deployed Engineer · Cleveland, Ohio",
     "backToTopLabel": "Back to top"
   }
 }
